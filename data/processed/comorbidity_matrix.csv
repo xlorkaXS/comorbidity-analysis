@@ -1,0 +1,24 @@
+main_psych_code,category_name,somatic_code,count
+F06.367,Cardiovascular,I11,1
+F06.367,Neurological,G93,1
+F06.6,Cardiovascular,I67,1
+F06.6,Neurological,G90,1
+F07.01,No reported somatic comorbidity,Z00,1
+F20,Neurological,G90,1
+F31.6,Genitourinary,N60,1
+F31.6,Ophthalmology / ENT,H35,1
+F32.1,Endocrine,E66,1
+F32.1,Respiratory,J45,1
+F33.1,Cardiovascular,I10,1
+F33.1,Musculoskeletal,M42,1
+F41.1,Endocrine,E66,1
+F41.2,Cardiovascular,I10,2
+F41.2,Endocrine,E66,1
+F41.2,Gastrointestinal,K29,1
+F41.2,No reported somatic comorbidity,Z00,1
+F42,Ophthalmology / ENT,H52,1
+F43.2,Cardiovascular,I10,1
+F43.2,Gastrointestinal,K29,1
+F45.2,Gastrointestinal,K58,1
+F51.0,Gastrointestinal,K29,1
+F51.0,Musculoskeletal,M42,1
